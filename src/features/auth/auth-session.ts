@@ -1,5 +1,5 @@
-const AUTH_STORAGE_KEY = 'auravezly.auth.session'
-export const AUTH_CHANGE_EVENT = 'auravezly-auth-change'
+const AUTH_STORAGE_KEY = 'aurvezly.auth.session'
+export const AUTH_CHANGE_EVENT = 'aurvezly-auth-change'
 
 function getStorageValue(storage: Storage) {
     return storage.getItem(AUTH_STORAGE_KEY)

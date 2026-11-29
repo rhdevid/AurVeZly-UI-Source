@@ -23,7 +23,7 @@ function Navbar() {
         <nav className="navbar-inner">
             <div className="navbar-brand">
             </div>
-                <Link to="/" className="navbar-brand-name">AuraVeZlyUI</Link>
+                <Link to="/" className="navbar-brand-name">AurVeZlyUI</Link>
             <div className="navbar-link">
                 <Link to="/">Home</Link>
                 <Link to="/profile" className="link-profile-navbar">Profil</Link>

@@ -129,7 +129,7 @@ function App() {
                         <button type="submit" onClick={(e) => e.stopPropagation()}>Search</button>
                     </form>
                     <div className="hero-btn">
-                        <a href="https://github.com/rhdev29/AuraVeZly-UI-Source" className="hero-btn-github" target="_blank" rel="noopener noreferrer">View On Github</a>
+                        <a href="https://github.com/rhdevid/AurVeZly-UI-Source" className="hero-btn-github" target="_blank" rel="noopener noreferrer">View On Github</a>
                         <button className="hero-btn-explore">Explore All Template</button>
                     </div>
                 </div>

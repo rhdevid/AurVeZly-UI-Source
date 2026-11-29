@@ -1,4 +1,4 @@
-name = "auravezly-ui-source"
+name = "aurvezly-ui-source"
 main = "backend/server.js"
 compatibility_date = "2026-09-09"
 
